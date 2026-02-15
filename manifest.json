@@ -1,0 +1,30 @@
+{
+    "manifest_version": 3,
+    "name": "Video Tracker",
+    "version": "1.0",
+    "description": "Track YouTube videos with categories and progress insights",
+  
+    "permissions": [
+      "storage",
+      "tabs",
+      "activeTab"
+    ],
+  
+    "host_permissions": [
+      "https://www.youtube.com/*",
+      "https://youtu.be/*"
+    ],
+  
+    "action": {
+      "default_popup": "popup.html"
+    },
+  
+    "content_scripts": [
+      {
+        "matches": ["https://www.youtube.com/*"],
+        "js": ["content.js"],
+        "run_at": "document_idle"
+      }
+    ]
+  }
+  

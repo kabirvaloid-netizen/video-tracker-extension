@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Video Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Header -->
+    <div class="header">
+        <h2>📺 Video Tracker</h2>
+        <label class="switch">
+            <input type="checkbox" id="darkToggle">
+            <span class="slider"></span>
+        </label>
+    </div>
+
+    <!-- Actions -->
+    <div class="actions">
+        <button id="addBtn">＋ Add</button>
+        <button id="clearBtn" class="danger">Clear</button>
+    </div>
+
+    <!-- Insights -->
+    <div class="insights">
+        <strong>📊 Progress Insights</strong>
+        <div id="overallAvg">Overall Avg: 0%</div>
+        <div id="studyAvg">Study Avg: 0%</div>
+        <div id="leisureAvg">Leisure Avg: 0%</div>
+
+    </div>
+
+    <!-- Study -->
+    <h3 class="section-title study">📘 Study</h3>
+    <ul id="studyList" class="list"></ul>
+
+    <!-- Leisure -->
+    <h3 class="section-title leisure">🎮 Leisure</h3>
+    <ul id="leisureList" class="list"></ul>
+
+</div>
+
+<script src="popup.js"></script>
+</body>
+</html>
